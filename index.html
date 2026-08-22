@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akash Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="brand">AKASH<span>.</span></div>
+
+        <div class="profile">
+            <div class="avatar">A</div>
+            <h3>Akash</h3>
+            <p>Developer & Learner</p>
+        </div>
+
+        <nav>
+            <a href="#dashboard">🏠 Dashboard</a>
+            <a href="#goals">🎯 Goals</a>
+            <a href="#learning">💻 Learning</a>
+            <a href="#tasks">📝 Tasks</a>
+            <a href="#projects">🚀 Projects</a>
+        </nav>
+    </aside>
+
+    <main class="main-content" id="dashboard">
+
+        <header class="topbar">
+            <div>
+                <p class="welcome">WELCOME BACK</p>
+                <h1>Hello, <span>Akash!</span> 👋</h1>
+                <p class="subtitle">Build. Learn. Improve. Repeat.</p>
+            </div>
+            <div class="date-box" id="dateBox"></div>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <p>Projects</p>
+                <h2>03</h2>
+                <span>🚀 Keep Building</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Skills Learning</p>
+                <h2>06</h2>
+                <span>💻 Growing Daily</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Today's Tasks</p>
+                <h2 id="taskCount">0</h2>
+                <span>📝 Stay Productive</span>
+            </div>
+        </section>
+
+        <section class="section" id="goals">
+            <div class="section-title">
+                <div>
+                    <p class="label">MY VISION</p>
+                    <h2>Current Goals</h2>
+                </div>
+            </div>
+
+            <div class="goal-grid">
+                <div class="goal-card">
+                    <span>01</span>
+                    <h3>Master Web Development</h3>
+                    <p>Improve HTML, CSS and JavaScript skills.</p>
+                </div>
+
+                <div class="goal-card">
+                    <span>02</span>
+                    <h3>Build Amazing Projects</h3>
+                    <p>Create useful websites and applications.</p>
+                </div>
+
+                <div class="goal-card">
+                    <span>03</span>
+                    <h3>Grow My Career</h3>
+                    <p>Learn continuously and become a skilled developer.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="learning">
+            <p class="label">MY JOURNEY</p>
+            <h2>Learning Progress</h2>
+
+            <div class="progress-card">
+                <div class="progress-info">
+                    <span>HTML</span><span>80%</span>
+                </div>
+                <div class="progress-bar"><div class="progress html"></div></div>
+
+                <div class="progress-info">
+                    <span>CSS</span><span>70%</span>
+                </div>
+                <div class="progress-bar"><div class="progress css"></div></div>
+
+                <div class="progress-info">
+                    <span>JavaScript</span><span>40%</span>
+                </div>
+                <div class="progress-bar"><div class="progress js"></div></div>
+
+                <div class="progress-info">
+                    <span>Python</span><span>30%</span>
+                </div>
+                <div class="progress-bar"><div class="progress python"></div></div>
+            </div>
+        </section>
+
+        <section class="section" id="tasks">
+            <p class="label">PRODUCTIVITY</p>
+            <h2>My Daily Tasks</h2>
+
+            <div class="task-input">
+                <input type="text" id="taskInput" placeholder="Add a new task...">
+                <button onclick="addTask()">Add Task</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <section class="section" id="projects">
+            <p class="label">PORTFOLIO</p>
+            <h2>My Projects</h2>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <span>01</span>
+                    <h3>NovaTech Website</h3>
+                    <p>Multi-page business website.</p>
+                </div>
+
+                <div class="project-card">
+                    <span>02</span>
+                    <h3>Akash Portfolio</h3>
+                    <p>Premium personal portfolio website.</p>
+                </div>
+
+                <div class="project-card">
+                    <span>03</span>
+                    <h3>Akash Dashboard</h3>
+                    <p>Personal productivity web application.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Akash Dashboard • Keep Moving Forward 🚀</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
